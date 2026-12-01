@@ -12,11 +12,11 @@
 | 仓库 | 内容 | 状态 |
 |---|---|---|
 | [fuheng-contract](https://github.com/fuhengio/fuheng-contract) | 契约规范：对象模型、能力目录、生命周期接口、数据分级路由、合规断言，以及[架构概览](https://github.com/fuhengio/fuheng-contract/blob/main/docs/architecture.md) | v0 初稿 |
-| fuheng-core | 内核、节点代理、命令行、基础控制台和参考能力包 | 规划中 |
+| [fuheng-core](https://github.com/fuhengio/fuheng-core) | 内核、节点代理、命令行、基础控制台和参考能力包 | M0 技术摸底完成，M1 开发中 |
 
 ## 项目现状
 
-项目处于设计阶段：契约规范的初稿已经公开，内核尚未开始编写。文中的性能数字都是目标值，所列开源组件都是候选。
+契约规范的初稿已经公开；内核完成了技术摸底（结论见 [fuheng-core/spikes](https://github.com/fuhengio/fuheng-core/blob/main/spikes/README.md)），正在开发第一个可用版本。文中的性能数字都是目标值，所列开源组件都是候选。
 
 ## 参与
 
